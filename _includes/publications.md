@@ -22,13 +22,11 @@ The code is written in Markdown and is intended to be used in a website or web p
 
 <h2 style="margin: 30px 0px 5px;">Publications <temp style="font-size:15px;">[</temp><a href="https://scholar.google.com/citations?user=DJSQsXEAAAAJ&hl=en" target="_blank" style="font-size:15px;">Google Scholar</a><temp style="font-size:15px;">]</temp><temp style="font-size:15px;">[</temp><a href="https://www.researchgate.net/scientific-contributions/Yuqi-Tang-2306085206" target="_blank" style="font-size:15px;">ResearchGate</a><temp style="font-size:15px;">]</temp></h2>
 
-<p style="margin: 0 0 10px;"><small>* Equal Contribution</small></p>
-
 <ul class="pub-list">
   <li>
     <a href="https://neurips.cc/virtual/2026/poster/139102">ClinMAS: A Knowledge-Grounded Multi-Agent Simulation Framework for Evaluating Clinical Reasoning in LLMs</a>.<br>
     <span class="pub-authors"><strong>Yuqi Tang<sup>*</sup></strong>, Jing Yu<sup>*</sup>, Zichang Su, Kehua Feng, Zhihui Zhu, Libin Wang, Lei Liang, Qiang Zhang, Keyan Ding, Huajun Chen</span><br>
-    <span class="pub-venue"><strong>NeurIPS 2026, Evaluations &amp; Datasets Track (Poster).</strong></span>
+    <span class="pub-venue"><strong>NeurIPS 2026, Evaluations &amp; Datasets Track.</strong></span>
     <a class="pub-btn pdf" href="https://openreview.net/forum?id=kxtifbesla" target="_blank">Paper</a>
     <a class="pub-btn code" href="https://github.com/HICAI-ZJU/ClinMAS" target="_blank">Code</a>
   </li>
@@ -39,6 +37,13 @@ The code is written in Markdown and is intended to be used in a website or web p
     <span class="pub-venue"><strong>EMNLP 2026 (Main Conference).</strong></span>
     <a class="pub-btn pdf" href="https://aclanthology.org/2026.emnlp-main.188.pdf" target="_blank">PDF</a>
     <a class="pub-btn code" href="https://github.com/James-TYQ/MTDEval" target="_blank">Code</a>
+  </li>
+
+  <li>
+    <a href="https://arxiv.org/abs/2607.28692">SciToolAgent-Evo: An Ontology-Aware Self-Evolving Agent for Open-World Scientific Tool Acquisition</a>.<br>
+    <span class="pub-authors"><strong>Yuqi Tang</strong>, Chenyi Zhou, Libin Wang, Keyan Ding, Qiang Zhang, Huajun Chen</span><br>
+    <span class="pub-venue"><strong>arXiv preprint (2026)</strong></span>
+    <a class="pub-btn pdf" href="https://arxiv.org/pdf/2607.28692" target="_blank" rel="noopener">PDF</a>
   </li>
 
   <li>
@@ -63,11 +68,6 @@ The code is written in Markdown and is intended to be used in a website or web p
     <a class="pub-btn pdf" href="https://doi.org/10.1007/s13755-025-00382-2" target="_blank" rel="noopener">Paper</a>
     <a class="pub-btn code" href="https://github.com/bymianbao/MPQA" target="_blank" rel="noopener">Code</a>
   </li>
-
-  <li>
-    <a href="https://ieeexplore.ieee.org/abstract/document/10884365/">Generating Multiple Choice Questions from Scientific Literature via Large Language Models</a>.<br>
-    <span class="pub-authors">Shunyang Luo<sup>*</sup>, <strong>Yuqi Tang<sup>*</sup></strong>, Mingyuan Jiang, Kehua Feng, Qiang Zhang, Keyan Ding</span><br>
-    <span class="pub-venue"><strong>ICKG 2024.</strong></span>
-    <a class="pub-btn pdf" href="https://ieeexplore.ieee.org/document/10884365" target="_blank">PDF</a>
-  </li>
 </ul>
+
+<p style="margin: 0 0 10px;"><small>* Equal Contribution</small></p>
