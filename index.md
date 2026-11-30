@@ -14,7 +14,7 @@ During my undergraduate studies, I interned at ZJUKG in ZJU, supervised by Dr. [
 
 - **Natural Language Processing**
 - **Large Language Model (LLM) Agents**
-- **AI for Science:** Biology (Protein Evolution)
+- **AI for Science (Protein Evolution)**
 - **Reinforcement Learning**
 
 ## Education

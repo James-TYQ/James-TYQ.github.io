@@ -4,11 +4,13 @@
 
 <ul>
 
-<li><strong>[DEC. 2026]</strong> Our <span style="color:#e74d3c"><a href="https://neurips.cc/virtual/2026/poster/139102">ClinMAS</a></span> poster is scheduled for the NeurIPS 2026 Evaluations &amp; Datasets Track.</li>
-<li><strong>[OCT. 2026]</strong> 🎉🎉 Our <span style="color:#e74d3c"><a href="https://aclanthology.org/2026.emnlp-main.188/">MTDEval</a></span> paper appeared in the EMNLP 2026 main conference proceedings.</li>
+<li><strong>[DEC. 2026]</strong> 🎉🎉 Our <a href="https://neurips.cc/virtual/2026/poster/139102">ClinMAS</a> paper is on the program for NeurIPS 2026 (Evaluations &amp; Datasets Track, poster).</li>
+<li><strong>[OCT. 2026]</strong> 🎉🎉 Our <a href="https://aclanthology.org/2026.emnlp-main.188/">MTDEval</a> paper is on the program for EMNLP 2026 (Main Conference).</li>
 <li><strong>[SEP. 2026]</strong> I started my Ph.D. in Computer Science and Technology at Zhejiang University.</li>
-<li><strong>[FEB. 2026]</strong> We published <span style="color:#e74d3c"><a href="https://doi.org/10.1038/s41597-026-06594-9">SciCUEval</a></span> in <i>Scientific Data</i>.</li>
-<li><strong>[SEP. 2025]</strong> 🎉🎉 One paper has been accepted by Health Information Science and Systems, Springer Nature.</li>
+<li><strong>[MAR. 2026]</strong> Our <a href="https://doi.org/10.1093/nsr/nwag140">survey of knowledge graphs in AI for science</a> was published in <i>National Science Review</i>.</li>
+<li><strong>[FEB. 2026]</strong> We published <a href="https://doi.org/10.1038/s41597-026-06594-9">SciCUEval</a> in <i>Scientific Data</i>.</li>
+<li><strong>[OCT. 2025]</strong> Our paper on <a href="https://doi.org/10.1007/s13755-025-00382-2">MRI quality assessment</a> was published in <i>Health Information Science and Systems</i>.</li>
+<li><strong>[AUG. 2024]</strong> I began a semester-long exchange at the <a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a>.</li>
 
 <!-- <li><strong>[DEC. 2023]</strong> The <span style="color:#e74d3c"><a href="https://goindex.chen-song90.workers.dev">Googledrive index</a></span> has been now integrated to the webblog.</li>
 <li><strong>[DEC. 2023]</strong> The <span style="color:#e74d3c"><a href="https://songchen.science/blog/gallery/">Hitchhiker's Gallery</a></span> has been released, thanks to anzai's <span style="color:#e74d3c"><a href="https://github.com/anzai249/easy-masonry/tree/main">work: easy-masonry</a></span> </li>
