@@ -5,7 +5,8 @@ function createVisitorGlobe(canvas, textureURL) {
 
   const tau = 2 * Math.PI;
   const radians = Math.PI / 180;
-  const tilt = 18 * radians;
+  // This angle brings every regional anchor, including Antarctica, into view each turn.
+  const tilt = -5 * radians;
   const sinTilt = Math.sin(tilt);
   const cosTilt = Math.cos(tilt);
   const size = 320;

@@ -23,7 +23,29 @@
     return response.json();
   }
 
-  Promise.all([readJSON(snapshot), readJSON("./assets/data/country-points.json")])
-    .then(([observed, coordinates]) => globe.setCountries(observed, coordinates))
-    .catch(() => {}); // Continue rotating without unverified markers.
+  let coordinates;
+  let loading = false;
+  let lastRefresh = 0;
+  const refreshInterval = 5 * 60 * 1000;
+
+  async function refreshCountries() {
+    if (document.hidden || loading || Date.now() - lastRefresh < refreshInterval) return;
+    loading = true;
+    try {
+      coordinates ??= await readJSON("./assets/data/country-points.json");
+      const url = new URL(snapshot);
+      url.searchParams.set("v", Math.floor(Date.now() / refreshInterval));
+      const observed = await readJSON(url);
+      if (Array.isArray(observed)) globe.setCountries(observed, coordinates);
+      lastRefresh = Date.now();
+    } catch {
+      // Retain the last verified dots if the data source is temporarily unavailable.
+    } finally {
+      loading = false;
+    }
+  }
+
+  refreshCountries();
+  setInterval(refreshCountries, refreshInterval);
+  document.addEventListener("visibilitychange", refreshCountries);
 })();
