@@ -4,7 +4,7 @@
 
 <ul>
 
-<li><strong>[SEP. 2026]</strong> 🎉🎉 Our paper <a href="https://neurips.cc/virtual/2026/poster/139102">ClinMAS</a> was accepted to the NeurIPS 2026 Evaluations &amp; Datasets Track.</li>
+<li><strong>[SEP. 2026]</strong> 🎉🎉 Our paper <a href="https://neurips.cc/virtual/2026/poster/139102">ClinMAS</a> was accepted to NeurIPS 2026 (Evaluations &amp; Datasets Track).</li>
 <li><strong>[SEP. 2026]</strong> I started my Ph.D. in Computer Science and Technology at Zhejiang University.</li>
 <li><strong>[AUG. 2026]</strong> 🎉🎉 Our paper <a href="https://aclanthology.org/2026.emnlp-main.188/">MTDEval</a> was accepted to the EMNLP 2026 main conference.</li>
 <li><strong>[JUL. 2026]</strong> We released our <a href="https://arxiv.org/abs/2607.28692">SciToolAgent-Evo</a> preprint on arXiv.</li>
