@@ -1,53 +1,29 @@
 (() => {
-  const globe = document.getElementById("visitor-stats");
   const homepage = new URL("https://james-tyq.github.io/");
-  const isHomepage = location.origin === homepage.origin &&
-    ["/", "/index.html"].includes(location.pathname);
-  const headers = { "x-bsz-referer": homepage.href };
-  const storageKey = "bsz-id";
-
-  async function loadVisitorCount() {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 8000);
-    try {
-      if (isHomepage) {
-        try {
-          const identity = localStorage.getItem(storageKey);
-          if (identity) headers.Authorization = "Bearer " + identity;
-        } catch {
-          // Browsers with restricted storage can still request the counter.
-        }
-      }
-
-      const response = await fetch("https://bsz.iirose.cn/api", {
-        method: isHomepage ? "POST" : "GET",
-        headers,
-        credentials: "omit",
-        referrerPolicy: "no-referrer",
-        cache: "no-store",
-        signal: controller.signal
-      });
-      if (!response.ok) throw new Error("Counter request failed");
-      const result = await response.json();
-      const count = result.data?.site_uv;
-      if (!result.success || !Number.isSafeInteger(count) || count < 0) {
-        throw new Error("Invalid visitor count");
-      }
-      globe.title = count.toLocaleString("en-US") + (count === 1 ? " unique visitor" : " unique visitors");
-      const identity = response.headers.get("Set-Bsz-Identity");
-      if (isHomepage && identity) {
-        try {
-          localStorage.setItem(storageKey, identity);
-        } catch {
-          // The count remains available when storage is restricted.
-        }
-      }
-    } catch {
-      globe.removeAttribute("title");
-    } finally {
-      clearTimeout(timer);
-    }
+  if (location.origin === homepage.origin && ["/", "/index.html"].includes(location.pathname)) {
+    const count = new URL("https://librecounter.org/count");
+    count.searchParams.set("url", homepage.href);
+    // Send the canonical homepage only, without cookies, query strings, or a referrer.
+    fetch(count, {
+      mode: "no-cors",
+      credentials: "omit",
+      referrerPolicy: "no-referrer",
+      cache: "no-store"
+    }).catch(() => {});
   }
 
-  if (globe) loadVisitorCount();
+  const canvas = document.getElementById("country-globe");
+  if (!canvas) return;
+  const globe = createVisitorGlobe(canvas, "./assets/img/globe-land.png");
+  const snapshot = "https://raw.githubusercontent.com/James-TYQ/James-TYQ.github.io/visitor-locations/countries.json";
+
+  async function readJSON(url) {
+    const response = await fetch(url, {credentials: "omit", referrerPolicy: "no-referrer"});
+    if (!response.ok) throw new Error("Visitor map data unavailable");
+    return response.json();
+  }
+
+  Promise.all([readJSON(snapshot), readJSON("./assets/data/country-points.json")])
+    .then(([observed, coordinates]) => globe.setCountries(observed, coordinates))
+    .catch(() => {}); // Continue rotating without unverified markers.
 })();

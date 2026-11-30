@@ -1,0 +1,60 @@
+name: Refresh visitor countries
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visitor-locations.yml'
+      - '.github/scripts/update-visitor-locations.py'
+      - 'assets/data/country-points.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitor-country-snapshot
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch aggregated countries
+        run: |
+          python3 .github/scripts/update-visitor-locations.py assets/data/country-points.json "$RUNNER_TEMP/countries.json"
+      - name: Publish country codes on the data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          ref=refs/heads/visitor-locations
+          remote_ref=$(git ls-remote origin "$ref")
+          if [[ -n "$remote_ref" ]]; then
+            git fetch --depth=1 origin "$ref"
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan visitor-locations
+          fi
+          # Keep a country's dot after its first visit, including quiet months.
+          python3 - "$RUNNER_TEMP/countries.json" <<'PYTHON'
+          import json
+          import sys
+          from pathlib import Path
+
+          out = Path("countries.json")
+          previous = json.loads(out.read_text()) if out.is_file() else []
+          observed = json.loads(Path(sys.argv[1]).read_text())
+          out.write_text(json.dumps(sorted(set(previous) | set(observed)), separators=(",", ":")) + "\n")
+          PYTHON
+          git add -- countries.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Refresh observed visitor countries'
+          git push origin "HEAD:$ref"

@@ -1,0 +1,5 @@
+country-points.json stores representative coordinates [latitude,longitude], rounded to 0.01 degrees, for 249 ISO 3166-1 alpha-2 countries and territories. These describe countries rather than individual visitor coordinates.
+Source: Wikidata structured data, CC0, https://www.wikidata.org/wiki/Wikidata:Licensing
+Properties: P297 ISO 3166-1 alpha-2 code, P625 coordinate location. Retrieved 2026-11-30 from https://query.wikidata.org/sparql using:
+SELECT ?item ?code ?coordinate WHERE { ?item wdt:P297 ?code; wdt:P625 ?coordinate. FILTER NOT EXISTS { ?item wdt:P576 ?end } }
+Filtered codes to the ISO list in IANA tzdata's iso3166.tab (https://data.iana.org/time-zones/tzdb/iso3166.tab). Duplicate results for AQ and CY had the same coordinates.

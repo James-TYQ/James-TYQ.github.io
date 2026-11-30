@@ -1,6 +1,11 @@
-<figure id="visitor-stats" style="width: 300px; max-width: 100%; margin: 0; text-align: center;">
-  <iframe src="./assets/visitor-globe.html" title="Rotating world globe" width="300" height="330" loading="lazy"
-    sandbox="allow-scripts" referrerpolicy="no-referrer" tabindex="-1"
-    style="display: block; width: 100%; height: auto; aspect-ratio: 10 / 11; border: 0; pointer-events: none;"></iframe>
+<figure id="visitor-stats" style="position: relative; width: 300px; max-width: 100%; margin: 0;">
+  <canvas id="country-globe" width="320" height="320" role="img" aria-label="Visitor countries and regions"
+    style="display: block; width: 100%; height: auto; border-radius: 50%;"></canvas>
+  <details style="text-align: right; font-size: .85em;">
+    <summary aria-label="About this visitor map" title="About this visitor map" style="display: inline-block; cursor: pointer;">ⓘ</summary>
+    <p>Each dot marks a country or region that has visited this homepage.
+      <a href="https://librecounter.org/">LibreCounter</a> estimates the country or region from the IP address of a visit.</p>
+  </details>
 </figure>
-<script defer src="assets/js/visitors.js"></script>
+<script defer src="./assets/js/visitor-globe.js"></script>
+<script defer src="./assets/js/visitors.js"></script>
