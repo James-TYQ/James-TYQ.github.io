@@ -6,7 +6,7 @@ layout: homepage
 
 <h2 style="margin: 60px 0px 10px;">Short Bio</h2>
 
-I am a Ph.D. student in Computer Science and Technology at [Zhejiang University](https://www.zju.edu.cn). During my undergraduate studies at the [ZJUI Institute](https://zjui.intl.zju.edu.cn), I worked under the supervision of Prof. [Huajun Chen](https://person.zju.edu.cn/en/huajun) and Prof. [Qiang Zhang](https://person.zju.edu.cn/en/zhangqiang).
+I am a Ph.D. student in Computer Science and Technology at [Zhejiang University](https://www.zju.edu.cn), advised by Prof. [Huajun Chen](https://person.zju.edu.cn/en/huajun) and Prof. [Qiang Zhang](https://person.zju.edu.cn/en/zhangqiang). I completed my undergraduate studies at the [ZJU–UIUC Institute](https://zjui.intl.zju.edu.cn/).
 
 During my undergraduate studies, I interned at ZJUKG in ZJU, supervised by Dr. [Keyan Ding](https://scholar.google.com/citations?user=A7u-ZowAAAAJ&hl=zh-CN) and interned at SSAIL in UIUC, supervised by Prof. [Minjia Zhang](https://minjiazhang.github.io). My research involves Large Language Models (LLMs) Evaluation and Fine-Tuning, Multimodal Retrieval-augmented Generation (MRAG), AI for Science (AI4Science), and its Applications.
 
