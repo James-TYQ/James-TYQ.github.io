@@ -27,7 +27,7 @@ The code is written in Markdown and is intended to be used in a website or web p
     <a href="https://neurips.cc/virtual/2026/poster/139102">ClinMAS: A Knowledge-Grounded Multi-Agent Simulation Framework for Evaluating Clinical Reasoning in LLMs</a>.<br>
     <span class="pub-authors"><strong>Yuqi Tang</strong>, Jing Yu, Zichang Su, Kehua Feng, Zhihui Zhu, Libin Wang, Lei Liang, Qiang Zhang, Keyan Ding, Huajun Chen</span><br>
     <span class="pub-venue"><strong>NeurIPS 2026, Evaluations &amp; Datasets Track (Poster).</strong></span>
-    <a class="pub-btn pdf" href="https://openreview.net/pdf?id=kxtifbesla" target="_blank">PDF</a>
+    <a class="pub-btn pdf" href="https://openreview.net/forum?id=kxtifbesla" target="_blank">Paper</a>
     <a class="pub-btn code" href="https://github.com/HICAI-ZJU/ClinMAS" target="_blank">Code</a>
   </li>
 
