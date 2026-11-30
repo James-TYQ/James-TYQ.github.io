@@ -1,5 +1,5 @@
 (() => {
-  const display = document.getElementById("visitor-count");
+  const globe = document.getElementById("visitor-stats");
   const homepage = new URL("https://james-tyq.github.io/");
   const isHomepage = location.origin === homepage.origin &&
     ["/", "/index.html"].includes(location.pathname);
@@ -9,7 +9,6 @@
   async function loadVisitorCount() {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 8000);
-    display.textContent = "Loading…";
     try {
       if (isHomepage) {
         try {
@@ -34,7 +33,7 @@
       if (!result.success || !Number.isSafeInteger(count) || count < 0) {
         throw new Error("Invalid visitor count");
       }
-      display.textContent = count.toLocaleString("en-US");
+      globe.title = count.toLocaleString("en-US") + (count === 1 ? " unique visitor" : " unique visitors");
       const identity = response.headers.get("Set-Bsz-Identity");
       if (isHomepage && identity) {
         try {
@@ -44,11 +43,11 @@
         }
       }
     } catch {
-      display.textContent = "Unavailable";
+      globe.removeAttribute("title");
     } finally {
       clearTimeout(timer);
     }
   }
 
-  if (display) loadVisitorCount();
+  if (globe) loadVisitorCount();
 })();
