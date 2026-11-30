@@ -1,17 +1,17 @@
 # Basic Information 
 title: Yuqi Tang (唐宇祺)
-position: Senior Undergraduate
+position: Ph.D. Student in Computer Science
 affiliation: Zhejiang University
 affiliation_link: https://www.zju.edu.cn/
 affiliation_logo: ./assets/img/spinion.svg
-email: yuqi.22 (at) intl.zju.edu.cn
+email: tyq23@zju.edu.cn
 email2: jamestt0396 (at) gmail.com
-address: No. 718 Haizhou East Road, Haining, Zhejiang Province
+address: Hangzhou, China
 
 # Search Engine Optimization (SEO)
 keywords: yuqi tang, tang yuqi, yuqitang, tangyuqi
 canonical: https://james-tyq.github.io/
-description: Yuqi Tang is a final-year undergraduate student at Zhejiang University. His research lies at using Large Language Models (LLMs) to develop new concepts for AI for Science, AI for Engineering, and AI for Business.
+description: Yuqi Tang is a Ph.D. student at Zhejiang University studying how to evaluate large language models in dialogue, clinical reasoning, and scientific context understanding.
 
 # The option is used to enable the Johns Hopkins template.
 enable_hopkins_logo: false
@@ -26,7 +26,7 @@ linkedin: https://www.linkedin.com/in/yuqi-tang-89b581334/
 researchgate: https://www.researchgate.net/scientific-contributions/Yuqi-Tang-2306085206
 
 # Images 
-avatar: ./assets/img/yuqi.jpg
+avatar: assets/img/yuqi-portrait.webp
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 

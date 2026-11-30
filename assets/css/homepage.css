@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+  --paper: #fcfbf8;
+  --ink: #202b28;
+  --muted: #54605b;
+  --accent: #265e4f;
+  --line: #d6dbd3;
+  --serif: Baskerville, "Iowan Old Style", Georgia, "Songti SC", serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--accent); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration: underline; color: #173c31; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.skip { position: absolute; top: -5rem; left: .5rem; background: white; padding: .5rem; z-index: 1; }
+.skip:focus { top: .5rem; }
+.page { width: min(1080px, 89%); margin: 0 auto; }
+.mast, nav, .contact, .resources, .footer { display: flex; align-items: center; }
+.mast { border-bottom: 1px solid var(--line); min-height: 70px; justify-content: space-between; gap: 1rem; }
+.mast a { text-decoration: none; }
+.mast a:hover { text-decoration: underline; }
+.institution { font: 600 20px/1.2 var(--serif); color: var(--ink); }
+nav { gap: clamp(14px, 2.2vw, 32px); font-size: 14px; }
+nav a { color: var(--muted); }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) clamp(180px, 20vw, 226px); align-items: center; gap: clamp(40px, 8vw, 116px); padding: clamp(40px, 6vw, 76px) 0; }
+h1, h2, h3, p, ul, ol { margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; }
+h1 { font-size: clamp(46px, 5.8vw, 76px); line-height: 1.1; letter-spacing: -.045em; }
+h1 span { font-family: "Songti SC", "STSong", serif; font-size: .36em; letter-spacing: .05em; color: var(--muted); white-space: nowrap; margin-left: .22em; }
+.position { margin-top: 9px; color: var(--accent); font-size: clamp(15px, 1.5vw, 18px); font-weight: 550; }
+.bio { max-width: 660px; font-size: clamp(16px, 1.45vw, 18px); margin: 18px 0; line-height: 1.58; }
+.contact, .resources { gap: 9px 20px; flex-wrap: wrap; font-size: 14px; }
+.portrait { display: block; width: 100%; height: auto; border-radius: 8px; }
+.columns { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: clamp(40px, 7.5vw, 104px); border-top: 2px solid var(--ink); padding: 34px 0 52px; }
+h2 { font-size: clamp(27px, 3vw, 36px); line-height: 1.2; letter-spacing: -.025em; }
+h3 { font-size: clamp(23px, 2.3vw, 29px); line-height: 1.15; letter-spacing: -.014em; }
+h3 a { color: var(--ink); text-decoration: none; }
+ul, ol { list-style: none; padding: 0; }
+.papers li { padding: 24px 0; border-bottom: 1px solid var(--line); }
+.papers li:last-child { border: 0; padding-bottom: 0; }
+.venue, .when, time { font-size: 12px; letter-spacing: .035em; font-weight: 650; color: var(--accent); }
+.venue { margin-bottom: 8px; }
+.venue span { color: var(--muted); font-weight: 500; }
+.authors { color: var(--muted); font-size: 14px; line-height: 1.5; margin-top: 9px; }
+.authors strong { color: var(--ink); }
+.equal { font-size: .92em; }
+.summary { margin: 9px 0; font-size: 15px; }
+.sidebar section + section { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 24px; }
+.sidebar h2 { font-size: 27px; }
+.sidebar p, .sidebar li { font-size: 15px; }
+.sidebar li, .sidebar section > p { margin-top: 15px; }
+time, .when, .education strong { display: block; }
+time, .when { margin-bottom: 3px; }
+.education strong { font-weight: 600; }
+.footer { border-top: 1px solid var(--line); justify-content: space-between; gap: 16px; padding: 22px 0 32px; color: var(--muted); font-size: 13px; flex-wrap: wrap; }
+#visitor-count { color: var(--accent); font-size: 16px; font-variant-numeric: tabular-nums; }
+.footer [lang] { margin-left: .4em; }
+@media (max-width: 720px) {
+  .columns { grid-template-columns: 1fr; gap: 36px; }
+  .profile { grid-template-columns: 1fr 128px; gap: 24px; }
+}
+@media (max-width: 550px) {
+  .page { width: calc(100% - 36px); }
+  .mast { min-height: 60px; gap: 10px; flex-wrap: wrap; padding: 10px 0; }
+  .institution { font-size: 17px; }
+  nav { gap: 12px; font-size: 13px; }
+  .profile { display: block; position: relative; padding: 36px 0 30px; }
+  .intro h1 { padding-right: 80px; font-size: clamp(37px, 9vw, 46px); }
+  h1 span { display: block; margin: 4px 0 0; font-size: 17px; }
+  .portrait { position: absolute; right: 0; top: 32px; width: 69px; border-radius: 6px; }
+  .position { margin-top: 17px; }
+  .bio { margin: 12px 0 16px; }
+  .contact { gap: 8px 14px; }
+  .columns { padding-top: 25px; }
+}
