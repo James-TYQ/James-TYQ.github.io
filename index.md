@@ -23,10 +23,10 @@ During my undergraduate studies, I interned at ZJUKG in ZJU, supervised by Dr. [
 - **B.S. in Computer Engineering**, 2022 – 2026, [University of Illinois Urbana-Champaign](https://illinois.edu), USA
 
 ## Honors and Awards
-- **Outstanding Graduate of Zhejiang University**, 2026
+- **Outstanding Graduate**, Zhejiang University, 2026
 - **Graduated with Honors**, University of Illinois Urbana-Champaign, 2026
-- **Zhejiang University Second-class Scholarship**, June 2024
-- **Academic Excellence Student, Innovation Excellence Student**, Zhejiang University, September 2024
+- **Academic Excellence Student** & **Innovation Excellence Student**, Zhejiang University, September 2024
+- **Second-Class Scholarship**, Zhejiang University, June 2024
 
 {% include_relative _includes/news.md %}
 
