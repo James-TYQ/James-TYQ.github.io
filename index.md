@@ -26,7 +26,7 @@ During my undergraduate studies, I interned at ZJUKG in ZJU, supervised by Dr. [
 - **Outstanding Graduate of Zhejiang University**, 2026
 - **Graduated with Honors**, University of Illinois Urbana-Champaign, 2026
 - **Zhejiang University Second-class Scholarship**, June 2024
-- **Academic Excellence Student, Innovation Excellence Student**, September 2024
+- **Academic Excellence Student, Innovation Excellence Student**, Zhejiang University, September 2024
 
 {% include_relative _includes/news.md %}
 
